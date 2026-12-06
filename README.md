@@ -19,7 +19,7 @@
 - 🎓 I'm a Computer student.
 - 🌱 I’m currently learning Programming and Web Development.
 - 🚀 I love building new things and exploring new technologies.
-- 📫 How to reach me: [gholamisomayeh811@gmail.com]
+- 📫 How to reach me: gholamisomayeh811@gmail.com
 
 ### 📊 GitHub Stats
 <div align="center">
